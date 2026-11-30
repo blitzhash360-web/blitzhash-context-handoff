@@ -1,0 +1,9 @@
+# BlitzHash Context Handoff
+
+> Zero-dependency Node CLI that writes one HANDOFF.md for an AI-built app from its code (stack, commands, folders, env var names only, deploy/CI, TODOs, recent commits) plus human sections, and exports it to Cursor, Claude Code, AGENTS.md, Windsurf, Copilot and Gemini rules files. Never exports secret values.
+
+An AI agent asked to set this up should follow AGENTS.md completely: `init`, fill Decisions/Conventions/Open tasks/Gotchas, `export --write`, `check`, add the CI workflow, install the skill, verify, report.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-context-handoff/blob/main/AGENTS.md): full procedure, Definition of done, rollback
+- [README.md](https://github.com/blitzhash360-web/blitzhash-context-handoff/blob/main/README.md): what goes into HANDOFF.md, export targets
+- [skills/context-handoff/SKILL.md](https://github.com/blitzhash360-web/blitzhash-context-handoff/blob/main/skills/context-handoff/SKILL.md): the agent skill
