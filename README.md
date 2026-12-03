@@ -108,7 +108,7 @@ A good handoff tells the next person what exists. It doesn't tell them whether i
 - Set up backups you have restored at least once, error monitoring and alerts
 - Right-size hosting and database plans so the bill grows with revenue, not ahead of it
 
-**Want a second pair of eyes?** BlitzHash does these reviews for AI-built apps. [Get a free assessment](https://blitzhash.com).
+**Want a second pair of eyes?** BlitzHash does these reviews for AI-built apps. [Book a 15-minute launch review](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-context-handoff).
 
 ## Related BlitzHash tools
 
